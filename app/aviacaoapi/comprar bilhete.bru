@@ -1,0 +1,21 @@
+meta {
+  name: comprar bilhete
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://127.0.0.1:8080/compra/842/
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+          "nif_cliente": "111123445",
+          "bilhetes": [
+              {"nome": "João Silva", "prim_classe": true},
+              {"nome": "Maria Costa", "prim_classe": false}
+          ]
+      }
+}

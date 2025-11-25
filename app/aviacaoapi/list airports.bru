@@ -1,0 +1,21 @@
+meta {
+  name: list airports
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://127.0.0.1:8080/
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+          "nif_cliente": "123456789",
+          "bilhetes": [
+              {"nome": "João Silva", "prim_classe": true},
+              {"nome": "Maria Costa", "prim_classe": false}
+          ]
+      }
+}
